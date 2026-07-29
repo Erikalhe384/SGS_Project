@@ -291,10 +291,10 @@ class ProcesarMarcajeView(EntidadesSesionMixin, View):
             # Si hay algún EPI obligatorio que no fue detectado, se RECHAZA
             if obligatorios_faltantes:
                 cabecera.estado = 'R'
-                mensaje = f"Acceso Denegado. No se detectaron los siguientes EPI obligatorios: {', '.join(obligatorios_faltantes)}."
+                mensaje = f"No se detectaron los siguientes EPI obligatorios: {', '.join(obligatorios_faltantes)}."
             else:
                 cabecera.estado = 'A'
-                mensaje = "Acceso Autorizado. Se validaron correctamente todos los EPI requeridos."
+                mensaje = "Se validaron correctamente todos los EPI requeridos, marcaje realizado con éxito."
 
             cabecera.save()
 
