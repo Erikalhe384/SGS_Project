@@ -294,7 +294,7 @@ class ProcesarMarcajeView(EntidadesSesionMixin, View):
                 mensaje = f"No se detectaron los siguientes EPI obligatorios: {', '.join(obligatorios_faltantes)}."
             else:
                 cabecera.estado = 'A'
-                mensaje = "Se validaron correctamente todos los EPI requeridos, marcaje realizado con éxito."
+                mensaje = "Se validaron correctamente todos los EPI requeridos."
 
             cabecera.save()
 
