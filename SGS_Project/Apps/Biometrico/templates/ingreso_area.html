@@ -340,10 +340,10 @@
                                     <button type="button" class="btn-action-main mb-2" onclick="abrirCamara()">
                                         <i class="fa-solid fa-expand me-2"></i> Abrir Cámara y Validar Ingreso
                                     </button>
-                                    <button type="button" class="btn btn-outline-secondary w-100 fw-bold"
-                                            onclick="document.getElementById('input-foto-prueba').click()">
-                                        <i class="fa-solid fa-upload me-2"></i> Subir Foto de Prueba
-                                    </button>
+<!--                                    <button type="button" class="btn btn-outline-secondary w-100 fw-bold"-->
+<!--                                            onclick="document.getElementById('input-foto-prueba').click()">-->
+<!--                                        <i class="fa-solid fa-upload me-2"></i> Subir Foto de Prueba-->
+<!--                                    </button>-->
                                 </div>
                             </div>
 
@@ -360,10 +360,10 @@
                                     <button type="button" class="btn-action-main bg-secondary" onclick="abrirCamara()">
                                         <i class="fa-solid fa-camera me-2"></i> Escanear y Confirmar Salida
                                     </button>
-                                    <button type="button" class="btn btn-outline-secondary w-100 fw-bold mt-2"
-                                            onclick="document.getElementById('input-foto-prueba').click()">
-                                        <i class="fa-solid fa-upload me-2"></i> Subir Foto de Prueba
-                                    </button>
+<!--                                    <button type="button" class="btn btn-outline-secondary w-100 fw-bold mt-2"-->
+<!--                                            onclick="document.getElementById('input-foto-prueba').click()">-->
+<!--                                        <i class="fa-solid fa-upload me-2"></i> Subir Foto de Prueba-->
+<!--                                    </button>-->
                                 </div>
                             </div>
 
@@ -728,7 +728,7 @@
                                 }
                             });
                         } else {
-                            Swal.fire('Acceso Rechazado', data.mensaje, 'error').then((result) => {
+                            Swal.fire('Detección Rechazada', data.mensaje, 'error').then((result) => {
                                 if (result.isConfirmed) {
                                     window.location.reload();
                                 }

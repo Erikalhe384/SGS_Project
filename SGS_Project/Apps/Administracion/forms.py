@@ -82,7 +82,7 @@ class PersonaForm(FormModeloBase):
 
             # Ejecutamos todo seguro en una transacción
             with transaction.atomic():
-                # validar_cedula(cedula)  # Tu validador
+                validar_cedula(cedula)  # Tu validador
                 existe_cedula = Persona.objects.filter(identificacion=cedula).exists()
                 if existe_cedula:
                     raise ValueError(f'La cedula ingresada ya se encuentra registrada.')

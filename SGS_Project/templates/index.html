@@ -199,7 +199,9 @@
                     <ul class="dropdown-menu dropdown-menu-end shadow border-0">
                         <li><h6 class="dropdown-header">Mi cuenta</h6></li>
                         <li><a class="dropdown-item" href="{% url 'mi_perfil' %}"><i class="fas fa-user-circle me-2 text-muted"></i>Perfil</a></li>
+                        {% if persona_sesion.usuario.is_superuser or usuario_sesion.is_superuser %}
                         <li><a class="dropdown-item" href="{% url 'modulos_administracion' %}"><i class="fas fa-cog me-2 text-muted"></i>Configuración</a></li>
+                        {% endif %}
                         <li><hr class="dropdown-divider"/></li>
                         <li class="px-3 py-1">
                             <form action="{% url 'logout' %}" method="post" class="m-0">
